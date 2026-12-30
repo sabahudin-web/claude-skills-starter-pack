@@ -14,7 +14,7 @@ Every skill in this repo has been used in real daily operations — not demos, n
 
 | Skill | What it does | Setup |
 |-------|-------------|-------|
-| [operations-prompt-master](skills/operations-prompt-master/) | Converts messy voice notes or rough input into a production-ready prompt for any AI tool. Handles 30+ tool profiles — Claude Code, ChatGPT, Cursor, Midjourney, n8n, ElevenLabs, and more. | Zero setup |
+| [operations-prompt-master](skills/operations-prompt-master/) | Converts messy voice notes or rough input into a production-ready prompt for any AI tool. Handles 30+ tool profiles — Claude Code, ChatGPT, Cursor, Midjourney, ElevenLabs, and more. | Zero setup |
 | [operations-skill-improve](skills/operations-skill-improve/) | Takes a correction from a session and writes it permanently into the relevant skill's SKILL.md. Your AI gets smarter every time you correct it. | Zero setup |
 
 ### ⚙️ Operations
@@ -50,7 +50,7 @@ Every skill in this repo has been used in real daily operations — not demos, n
 
 | Skill | What it does | Setup |
 |-------|-------------|-------|
-| [brand-guidelines](skills/brand-guidelines/) | Applies Anthropic's official brand colors and typography (Poppins + Lora, dark/light/accent palette) to any artifact — presentations, documents, visuals. | Python + python-pptx |
+| [brand-guidelines](skills/brand-guidelines/) | Saves your brand colors, fonts and logo rules in one file, then applies them to any artifact: presentations, documents, visuals. | Zero setup (python-pptx for slides) |
 
 ---
 
@@ -64,7 +64,7 @@ Every skill in this repo has been used in real daily operations — not demos, n
 
 **Low setup — 1 context file or 1 MCP:**
 - delivery-visual-coaching → Excalidraw MCP
-- brand-guidelines → python-pptx installed
+- brand-guidelines → your colors and fonts (it asks once)
 
 **Medium setup — 2-3 MCPs + context files:**
 - operations-email-report → Gmail + Notion MCPs + reference files
@@ -87,13 +87,13 @@ Every skill in this repo has been used in real daily operations — not demos, n
 | operations-autoresearch | None | Python 3 required for deterministic eval mode |
 | operations-email-report | Gmail, Notion | 2 Notion DB IDs to configure |
 | operations-check-recent-calls | Notion, Fathom | 4 Notion DB IDs to configure |
-| operations-meeting-prep | Notion, Playwright, Relay or LinkedIn enrichment tool | 1 Notion DB ID + absolute path |
+| operations-meeting-prep | Notion, Playwright, LinkedIn enrichment tool | 1 Notion DB ID + absolute path |
 | offer-build-pitch-deck | Playwright | Python 3 required; brand assets to add |
 | acquisition-content-youtube-scripting | None | 2-3 context files to create |
 | acquisition-content-newsletter-subject-lines | Notion (routine mode only) | Standalone mode: zero setup |
 | acquisition-repurpose-linkedin-lead-magnet | Notion (optional) | For content dashboard push |
 | delivery-visual-coaching | Excalidraw | Brand config optional |
-| brand-guidelines | None (MCP) | python-pptx required |
+| brand-guidelines | None | python-pptx for slides only |
 
 Connect MCPs via your Claude Desktop or Claude Code settings. No `.mcp.json` is included — connect from your own settings.
 
@@ -102,7 +102,7 @@ Connect MCPs via your Claude Desktop or Claude Code settings. No `.mcp.json` is 
 ## Quick install
 
 ```bash
-git clone https://github.com/[your-username]/claude-skills-starter-pack
+git clone https://github.com/sabahudin-web/claude-skills-starter-pack
 cd claude-skills-starter-pack
 
 # Copy a skill to your Claude Code project
@@ -134,7 +134,13 @@ Once installed, trigger a skill in Claude Code by describing what you want in na
 | "write subject lines", "I need email subjects" | acquisition-content-newsletter-subject-lines |
 | "write a lead magnet post", "LinkedIn giveaway post" | acquisition-repurpose-linkedin-lead-magnet |
 | "create a visual for coaching", "make a mindmap" | delivery-visual-coaching |
-| "apply Anthropic brand", "brand guidelines" | brand-guidelines |
+| "apply my brand", "brand guidelines" | brand-guidelines |
+
+---
+
+## Credits
+
+`operations-prompt-master` is adapted from [prompt-master](https://github.com/nidhinjs/prompt-master) by Nidhin Joseph Nelson (MIT). Its licence is in [the skill folder](skills/operations-prompt-master/LICENSE.txt).
 
 ---
 
@@ -144,4 +150,4 @@ Once installed, trigger a skill in Claude Code by describing what you want in na
 
 Every skill in this pack runs daily in a real business. Battle-tested before it ships.
 
-→ [Connect on LinkedIn](https://www.linkedin.com/in/sabahudinmurtic/)
+→ [Connect on LinkedIn](https://www.linkedin.com/in/sabahudin-murtic/)

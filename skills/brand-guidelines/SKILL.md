@@ -1,73 +1,60 @@
 ---
 name: brand-guidelines
-description: Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.
-license: Complete terms in LICENSE.txt
+description: Applies the user's own brand colors, fonts and logo rules to any artifact, such as a presentation, document, web page or image. Use it when the user says "apply my brand", "make this on brand" or "brand guidelines", or when an artifact needs a consistent look.
 ---
 
-# Anthropic Brand Styling
+# Brand Guidelines
 
-## Overview
+Make every artifact look like it came from the same business. The brand lives in one file, `context/brand.md`, so it is set up once and reused.
 
-To access Anthropic's official brand identity and style resources, use this skill.
+## Step 1: Load the brand
 
-**Keywords**: branding, corporate identity, visual identity, post-processing, styling, brand colors, typography, Anthropic brand, visual formatting, visual design
+Read `context/brand.md`. If it exists, go to Step 3.
 
-## Brand Guidelines
+## Step 2: Set it up (first time only)
 
-### Colors
+Ask for these in one message. Accept a website link or a screenshot in place of hex codes, and read the values from it.
 
-**Main Colors:**
+1. Main color and one accent color
+2. Dark color for text and light color for backgrounds
+3. Heading font and body font
+4. Logo files, for light and dark backgrounds
+5. One thing the brand should never look like
 
-- Dark: `#141413` - Primary text and dark backgrounds
-- Light: `#faf9f5` - Light backgrounds and text on dark
-- Mid Gray: `#b0aea5` - Secondary elements
-- Light Gray: `#e8e6dc` - Subtle backgrounds
+Show the result and ask for a yes before saving it to `context/brand.md` in this format:
 
-**Accent Colors:**
+```markdown
+# Brand
 
-- Orange: `#d97757` - Primary accent
-- Blue: `#6a9bcc` - Secondary accent
-- Green: `#788c5d` - Tertiary accent
+| Role | Value |
+|---|---|
+| Main | #______ |
+| Accent | #______ |
+| Text | #______ |
+| Background | #______ |
+| Heading font | ______ (fallback: Arial) |
+| Body font | ______ (fallback: Georgia) |
+| Logo on light | path/to/file |
+| Logo on dark | path/to/file |
 
-### Typography
+Never: ______
+```
 
-- **Headings**: Poppins (with Arial fallback)
-- **Body Text**: Lora (with Georgia fallback)
-- **Note**: Fonts should be pre-installed in your environment for best results
+Never invent a missing value. Leave it blank and say so.
 
-## Features
+## Step 3: Apply it
 
-### Smart Font Application
+- **Headings:** heading font, in the text or main color.
+- **Body:** body font, in the text color.
+- **Accent:** one element per page or slide, for the thing that matters most.
+- **Shapes and charts:** main color first, then lighter tints of it, then the accent.
+- **Logo:** pick the version that fits the background. Never stretch or recolor it.
+- **Slides:** use python-pptx and set colors with `RGBColor`.
 
-- Applies Poppins font to headings (24pt and larger)
-- Applies Lora font to body text
-- Automatically falls back to Arial/Georgia if custom fonts unavailable
-- Preserves readability across all systems
+## Step 4: Check it
 
-### Text Styling
+- Text contrast is at least 4.5 to 1. If a brand color fails, use a darker shade and tell the user.
+- Only brand colors and fonts are used.
+- If a font is not installed, use the fallback and say which one.
 
-- Headings (24pt+): Poppins font
-- Body text: Lora font
-- Smart color selection based on background
-- Preserves text hierarchy and formatting
-
-### Shape and Accent Colors
-
-- Non-text shapes use accent colors
-- Cycles through orange, blue, and green accents
-- Maintains visual interest while staying on-brand
-
-## Technical Details
-
-### Font Management
-
-- Uses system-installed Poppins and Lora fonts when available
-- Provides automatic fallback to Arial (headings) and Georgia (body)
-- No font installation required - works with existing system fonts
-- For best results, pre-install Poppins and Lora fonts in your environment
-
-### Color Application
-
-- Uses RGB color values for precise brand matching
-- Applied via python-pptx's RGBColor class
-- Maintains color fidelity across different systems
+Report what changed in 2 or 3 lines.

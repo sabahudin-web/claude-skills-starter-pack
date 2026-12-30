@@ -14,7 +14,7 @@ Step-by-step setup for every skill in the pack.
 ## Step 1 — Clone the repo
 
 ```bash
-git clone https://github.com/[your-username]/claude-skills-starter-pack
+git clone https://github.com/sabahudin-web/claude-skills-starter-pack
 cd claude-skills-starter-pack
 ```
 
@@ -47,7 +47,7 @@ Connect MCPs from your Claude Desktop settings or via `.mcp.json` in your projec
 |-------|----------------|
 | operations-email-report | Gmail, Notion |
 | operations-check-recent-calls | Notion, Fathom (or your call recording/transcription tool) |
-| operations-meeting-prep | Notion, Playwright, Relay (for LinkedIn search) |
+| operations-meeting-prep | Notion, Playwright, your LinkedIn enrichment tool |
 | offer-build-pitch-deck | Playwright |
 | acquisition-content-newsletter-subject-lines | Notion (only for routine mode) |
 | acquisition-repurpose-linkedin-lead-magnet | Notion (optional — for content dashboard) |
@@ -218,7 +218,7 @@ After installing, verify each skill works by typing these prompts in Claude Code
 | acquisition-content-newsletter-subject-lines | "write subject lines" (paste a newsletter draft) |
 | acquisition-repurpose-linkedin-lead-magnet | "write a lead magnet post about [your resource]" |
 | delivery-visual-coaching | "make a mindmap about [topic]" |
-| brand-guidelines | "apply Anthropic brand to this presentation" |
+| brand-guidelines | "apply my brand to this presentation" |
 
 ---
 
@@ -236,4 +236,4 @@ After installing, verify each skill works by typing these prompts in Claude Code
 
 ## Questions?
 
-Open an issue on the repo or connect on LinkedIn → [Sabahudin Murtic](https://www.linkedin.com/in/sabahudinmurtic/)
+Open an issue on the repo or connect on LinkedIn → [Sabahudin Murtic](https://www.linkedin.com/in/sabahudin-murtic/)

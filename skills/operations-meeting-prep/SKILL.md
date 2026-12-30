@@ -58,10 +58,7 @@ If `dm_conversation` is non-empty, treat it as primary context — the lead's ow
    - Tool: `mcp__playwright__browser_snapshot`
    - Extract the most likely profile URL by name match.
 
-3. If Playwright fails: use Relay as fallback:
-   - Tool: `mcp__claude_ai_Relay_APP_Claude_Code__search_linkedin_for_profile`
-   - firstName, lastName, company (if known)
-   - Extract the profile URL from the result.
+3. If Playwright fails: ask the user to paste the LinkedIn profile URL.
 
 4. If no profile found: note "LinkedIn profile not found — enrichment limited" and continue with name-only context.
 

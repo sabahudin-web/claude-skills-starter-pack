@@ -1,6 +1,6 @@
 # Excalidraw Element Reference
 
-Complete JSON specifications for all element types. This is the definitive guide for generating valid Excalidraw JSON data — adapted to Sabahudin's brand color system.
+Complete JSON specifications for all element types. This is the definitive guide for generating valid Excalidraw JSON data — adapted to your brand color system.
 
 ---
 
@@ -116,7 +116,7 @@ Every element MUST include these properties:
 
 ---
 
-## Saba's Brand Color System
+## Your Brand Color System
 
 ### Semantic Palette
 
